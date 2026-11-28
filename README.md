@@ -2,12 +2,21 @@
 
 📍 **Bellevue, WA** | Software Engineer @ [Meta](https://about.meta.com/)
 
-Tech Lead building agentic AI platforms, Coding Agents (Devmate, Muse Code, and other 3p agents) and developer tools at Meta — helping engineers ship faster through AI-powered solutions for complex enterprise workflows.
+I'm a tech lead on coding agents and developer tools at Meta. I build the software that lets different agents work together and gives them the context they need for a task.
 
-## Work Experience
+## What I'm building at Meta
+
+- **Metamate v3 and Muse Code.** I'm building the core loop for Meta's coding-agent orchestrator and integrating Muse Code alongside Claude Code and Codex. The loop manages agent memory and execution state, plans tasks, and delegates each step to the right agent. I'm also building session persistence so developers and nontechnical colleagues can resume work across different machines with their context intact.
+- **Context governance and discovery.** I manage core plugins and help set the standards for what coding agents load by default. I build tools to search and rank skills, plugins, and commands using signals such as how often a component is used and which agents invoke it.
+- **Agent Marketplace.** I built and launched Meta's internal platform for distributing seven types of reusable agent components, including skills, plugins, settings, and commands. It supports both interactive and asynchronous workflows across Meta's own agents, Claude Code, Codex, and Gemini CLI. The marketplace has served **over 3 billion component downloads**.
+
+I also work on moonshot projects exploring how agents can help engineers move a change from authoring through code review, CI/CD, and landing in source control.
+
+## Earlier work
 
 ### Meta Platforms
-Team lead for AI Coding Agents, building AI-powered developer tools for all developers at Meta. Scaled agentic AI platforms and LLM orchestration for complex, large-scale code repositories like Android Open Source Project (AOSP), working on context engineering, evaluation frameworks, and GenAI-based code authoring tools for both 1st party (Devmate, MuseCode, MetaCode) and 3p Coding Agents (Codex, Claude Code).
+
+I built Devmate, a developer platform for engineers working on the Android Open Source Project (AOSP), and set up evaluations and benchmarks for its agent workflows. My earlier work also includes MetaCode and Llama-powered code authoring tools for Visual Studio built on the Language Server Protocol.
 
 ### Oracle Cloud Infrastructure
 Built the Touchless Region Build platform — a one-click automation system for spinning up new OCI cloud regions and deploying all OCI services end-to-end. Supported OCI's global expansion across 50+ regions and 400+ service teams.
